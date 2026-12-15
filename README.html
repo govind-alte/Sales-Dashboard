@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madhav Ecommerce Sales Dashboard | Project README</title>
+  <style>
+    :root {
+      --purple: #351044;
+      --purple-light: #6d3b78;
+      --pink: #a52b78;
+      --text: #25212b;
+      --muted: #686170;
+      --surface: #f7f4fa;
+      --border: #e7deec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: linear-gradient(135deg, #f8f4fb, #fff 55%, #f8edf5);
+      line-height: 1.65;
+    }
+    .container {
+      width: min(920px, calc(100% - 32px));
+      margin: 40px auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 36px rgba(53, 16, 68, .09);
+    }
+    header {
+      padding: 42px 48px;
+      color: #fff;
+      background: linear-gradient(115deg, #21072e, #54205f 58%, #8a246d);
+    }
+    header h1 { margin: 0 0 10px; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
+    header p { margin: 0; color: #eee3f2; font-size: 16px; }
+    main { padding: 36px 48px 48px; }
+    section { margin: 0 0 32px; }
+    h2 {
+      color: var(--purple);
+      font-size: 22px;
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #eadfed;
+    }
+    h3 { color: var(--purple-light); margin: 20px 0 8px; font-size: 17px; }
+    p { margin: 8px 0 12px; }
+    ul, ol { padding-left: 22px; margin: 8px 0; }
+    li { margin: 5px 0; }
+    code {
+      background: #f2edf5;
+      color: #5a2867;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-family: Consolas, monospace;
+      font-size: .92em;
+    }
+    pre {
+      background: #21142a;
+      color: #f7effb;
+      padding: 18px;
+      border-radius: 10px;
+      overflow-x: auto;
+      line-height: 1.5;
+    }
+    pre code { color: inherit; background: transparent; padding: 0; }
+    .note {
+      background: #f8f1fa;
+      border-left: 4px solid var(--pink);
+      padding: 12px 16px;
+      border-radius: 6px;
+      color: #51445a;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .feature {
+      padding: 13px 15px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: #fdfbfe;
+    }
+    .feature strong { display: block; color: var(--purple); }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; }
+    th { background: #f2eaf5; color: var(--purple); }
+    footer {
+      padding: 20px 48px;
+      background: #f8f4fa;
+      color: var(--muted);
+      text-align: center;
+      font-size: 14px;
+    }
+    @media (max-width: 620px) {
+      .container { margin: 16px auto; }
+      header, main { padding: 26px 22px; }
+      footer { padding: 18px 22px; }
+      .feature-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Madhav Ecommerce Sales Dashboard</h1>
+      <p>HTML, CSS and JavaScript project for exploring ecommerce sales and business performance.</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Project Overview</h2>
+        <p>This project presents an ecommerce sales dashboard that brings important business metrics and sales trends together in one place. It covers revenue, profit, quantity sold, customer performance, state-wise sales, product categories and payment methods.</p>
+        <p class="note"><strong>Dataset note:</strong> The accompanying Excel dataset is synthetically generated for learning and portfolio purposes. It does not contain actual Madhav store transaction records.</p>
+      </section>
+
+      <section>
+        <h2>Dashboard Features</h2>
+        <div class="feature-grid">
+          <div class="feature"><strong>KPI Cards</strong>Total Sales, Total Profit, Total Quantity and Average Order Value.</div>
+          <div class="feature"><strong>Quarter Filters</strong>Filter dashboard data by Q1, Q2, Q3 and Q4, or view all quarters.</div>
+          <div class="feature"><strong>Monthly Profit &amp; Loss</strong>Compare profit and loss across the months.</div>
+          <div class="feature"><strong>Top States</strong>Explore sales contribution by state.</div>
+          <div class="feature"><strong>Quantity by Category</strong>Review the distribution of quantities across product categories.</div>
+          <div class="feature"><strong>Top Customers</strong>Identify customers with the highest sales.</div>
+          <div class="feature"><strong>Payment Mode</strong>Compare COD, UPI, debit card, credit card and EMI.</div>
+          <div class="feature"><strong>Sub-Category Profit</strong>Compare profit across product sub-categories.</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Dataset Description</h2>
+        <p>The Excel workbook <code>Madhav_Ecommerce_Sales_Dataset.xlsx</code> contains two worksheets:</p>
+        <h3>1. Sales_Data</h3>
+        <p>Contains transaction-level sales records, including:</p>
+        <ul>
+          <li>Order ID and Order Date</li>
+          <li>Customer ID and Customer Name</li>
+          <li>State and City</li>
+          <li>Product ID, Product Name, Category and Sub-Category</li>
+          <li>Quantity, Unit Price and Discount Rate</li>
+          <li>Sales Amount, Product Cost, Other Cost and Profit</li>
+          <li>Payment Mode and Order Status</li>
+          <li>Month and Quarter</li>
+        </ul>
+        <h3>2. Product_Master</h3>
+        <p>Contains product reference information:</p>
+        <ul>
+          <li>Product ID and Product Name</li>
+          <li>Category and Sub-Category</li>
+          <li>Unit Cost and Unit Price</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Technologies Used</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Excel dataset</li>
+        </ul>
+        <p>Update this list if your implementation uses additional libraries or frameworks.</p>
+      </section>
+
+      <section>
+        <h2>Getting Started</h2>
+        <ol>
+          <li>Clone or download this repository.</li>
+          <li>Keep the HTML, CSS, JavaScript and dataset files in the project folder.</li>
+          <li>Open the main HTML file (for example, <code>index.html</code>) in a modern web browser.</li>
+          <li>If the dashboard loads the Excel dataset dynamically, confirm that the dataset path in your code is correct.</li>
+          <li>If your project uses JavaScript modules or fetch requests, run it using a local development server.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Suggested Repository Structure</h2>
+        <pre><code>Madhav-Ecommerce-Sales-Dashboard/
+│
+├── index.html
+├── style.css
+├── script.js
+├── Madhav_Ecommerce_Sales_Dataset.xlsx
+└── README.html</code></pre>
+        <p>Adjust the file names and folder structure to match your actual repository.</p>
+      </section>
+
+      <section>
+        <h2>Key Metrics</h2>
+        <table>
+          <thead><tr><th>Metric</th><th>Description</th></tr></thead>
+          <tbody>
+            <tr><td>Total Sales</td><td>Sum of sales amount.</td></tr>
+            <tr><td>Total Profit</td><td>Sum of profit.</td></tr>
+            <tr><td>Total Quantity</td><td>Sum of units sold.</td></tr>
+            <tr><td>Average Order Value</td><td>Total sales divided by distinct order count.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Dashboard Screenshot</h2>
+        <p>Add a screenshot of your dashboard to the repository, for example inside a <code>screenshots</code> folder.</p>
+        <pre><code>&lt;img src="screenshots/dashboard.png"
+     alt="Madhav Ecommerce Sales Dashboard"
+     width="100%"&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>Future Enhancements</h2>
+        <ul>
+          <li>Add date-range and product-level filters.</li>
+          <li>Add customer and product drill-down views.</li>
+          <li>Improve mobile and tablet responsiveness.</li>
+          <li>Add data refresh support for updated sales records.</li>
+          <li>Include additional KPIs such as order count, profit margin and return rate.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Author</h2>
+        <p><strong>Your Name</strong></p>
+        <p>Add your GitHub profile and LinkedIn links here.</p>
+      </section>
+    </main>
+
+    <footer>
+      Madhav Ecommerce Sales Dashboard · Portfolio Project
+    </footer>
+  </div>
+</body>
+</html>
